@@ -69,10 +69,10 @@ I'm an Information Technology undergraduate at the **University of Moratuwa** wi
 
 ### 📚 Currently Exploring
 
-Advanced Backend Development
-Software Architecture
-System Design
-AI Application Development
+- Advanced Backend Development
+- Software Architecture
+- System Design
+- AI Application Development
 
 ---
 
