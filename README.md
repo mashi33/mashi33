@@ -78,8 +78,8 @@ AI Application Development
 
 ### 🤝 Connect With Me
 
-- 💼 **LinkedIn:** [linkedin.com/in/malpawani-poornima-2226ba413](https://www.linkedin.com/in/malpawani-poornima-2226ba413)
-- 📧 **GitHub:** (https://github.com/mashi33) *(Replace with your active email)*
+-  **LinkedIn:** [linkedin.com/in/malpawani-poornima-2226ba413](https://www.linkedin.com/in/malpawani-poornima-2226ba413)
+-  **GitHub:** https://github.com/mashi33
 
 <div align="center">
   <br>
